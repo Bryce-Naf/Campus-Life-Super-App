@@ -119,6 +119,20 @@ h2 {
     height: 600px;
 }
 
+.calendar-card .fc .fc-daygrid-day-number,
+.calendar-card .fc .fc-col-header-cell-cushion {
+    color: #084298;
+}
+
+.calendar-card .fc .fc-day-other .fc-daygrid-day-top {
+    opacity: 0.6;
+}
+
+.calendar-card .fc .fc-event:not(.calendar-holiday) {
+    --fc-event-bg-color: #084298;
+    --fc-event-border-color: #052c65;
+}
+
 .fc .calendar-holiday {
     --fc-event-bg-color: #198754;
     --fc-event-border-color: #146c43;
@@ -126,6 +140,25 @@ h2 {
 }
 
 @media (max-width: 576px) {
+    header {
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    header > div > p {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-bottom: 0;
+    }
+
+    #navigation {
+        margin: 0;
+        padding: 0.25rem 0.4rem;
+        font-size: clamp(1rem, 4vw, 1.25rem);
+    }
+
     .home {
         flex-direction: column;
         gap: 1.5rem;
@@ -141,12 +174,49 @@ h2 {
         padding: 0.75rem;
     }
 
+    .fc .fc-header-toolbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+
+    .fc .fc-toolbar-chunk {
+        flex: 1 1 100%;
+        text-align: center;
+    }
+
+    .fc .fc-toolbar-chunk:nth-child(2) {
+        order: -1;
+    }
+
+    .fc .fc-toolbar-title {
+        font-size: clamp(1.1rem, 5vw, 1.5rem);
+    }
+
+    .fc .fc-button {
+        padding: 0.25rem 0.4rem;
+        font-size: 0.875rem;
+    }
+
     .map-card {
         margin: 0 0.75rem 1.5rem;
         padding: 0.75rem;
     }
 
     #campus-map {
-        height: 400px;
+        height: clamp(300px, 60vh, 400px);
+    }
+
+    .dining_hours {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .alpha,
+    .westy {
+        gap: 1rem;
+        padding: 1rem;
     }
 }
