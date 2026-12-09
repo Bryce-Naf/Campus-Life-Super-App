@@ -3,7 +3,9 @@ body {
 }
 
 #navigation {
-    font-size: 40px;
+    margin: 0 8px;
+    padding: 0.25rem 0.5rem;
+    font-size: 24px;
 }
 
 .home {
